@@ -12,18 +12,18 @@ R packages for genomic selection and breeding optimization.
 
 | Package | Description | Install |
 |---------|-------------|---------|
-| [**MateR**](https://github.com/TheRocinante-lab/MateR) | Genomic mating optimization | `devtools::install_github("TheRocinante-lab/MateR")` |
+| [**MateR**](https://github.com/TheRocinante-lab/MateR) | Genomic mating optimization for polyploids | `devtools::install_github("TheRocinante-lab/MateR")` |
 | [**TrainSel**](https://github.com/TheRocinante-lab/TrainSel) | Training population selection | `devtools::install_github("TheRocinante-lab/TrainSel")` |
 | [**GEmetrics**](https://github.com/TheRocinante-lab/GEmetrics) | Genotype-by-environment metrics | `devtools::install_github("TheRocinante-lab/GEmetrics")` |
-| [**OGM-OR**](https://github.com/TheRocinante-lab/OGM-OR) | [Add description] | `devtools::install_github("TheRocinante-lab/OGM-OR")` |
+| [**OGM-OR**](https://github.com/TheRocinante-lab/OGM-OR) | Genomic optimization tools | `devtools::install_github("TheRocinante-lab/OGM-OR")` |
 
-➡️ [View Packages Index](https://github.com/TheRocinante-lab/Packages)
+➡️ [View all packages](https://github.com/TheRocinante-lab/Packages)
 
 ---
 
 ## 📄 Publications
 
-Research papers organized by year.
+Research papers and manuscripts from the lab.
 
 ➡️ [**Publications**](https://github.com/TheRocinante-lab/Publications)
 
@@ -31,7 +31,7 @@ Research papers organized by year.
 
 ## 🧪 Bioinformatics
 
-Bioinformatics pipelines and analyses.
+Bioinformatics pipelines and genomic analyses.
 
 ➡️ [**Bioinformatics**](https://github.com/TheRocinante-lab/Bioinformatics)
 
@@ -63,7 +63,7 @@ Student projects and research.
 
 ## 🌐 Website
 
-Assets and resources for the [lab website](https://therocinante-lab.github.io).
+Lab website and supporting assets.
 
 ➡️ [**Website**](https://github.com/TheRocinante-lab/Website) | [**Live Site**](https://therocinante-lab.github.io)
 
